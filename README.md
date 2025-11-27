@@ -34,7 +34,7 @@ Installation & Setup
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/jainMaurya/Match_Mind.git
+git clone https://github.com/abhinavkumar-0506/Match_Mind.git
 ```
 
 2. **Navigate to the project directory:**
